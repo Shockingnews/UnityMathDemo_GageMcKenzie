@@ -458,11 +458,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a080f6034c4f47b4cae81c0d46bc8cad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  woodChest: 0
-  brozenChest: 0
-  silverChest: 0
-  goldChest: 0
-  pltaniumChest: 0
+  woodChest: 1000
+  brozenChest: 500
+  silverChest: 250
+  goldChest: 100
+  pltaniumChest: 25
   woodChestArry: f4010000fa000000640000003200000019000000
   brozenChestArry: f4010000fa000000960000004b00000032000000
   silverChestArry: 90010000c8000000af0000009600000064000000

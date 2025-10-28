@@ -2,6 +2,7 @@ using System;
 using Unity.Burst.Intrinsics;
 using UnityEngine;
 
+
 public class ChestsTables : MonoBehaviour
 {
     public int woodChest;
@@ -17,6 +18,7 @@ public class ChestsTables : MonoBehaviour
     
 
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,10 +28,14 @@ public class ChestsTables : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        System.Random hi = new System.Random(1000);
+        int chestNums = UnityEngine.Random.Range(pltaniumChest, woodChest + 1);
+
         if (Input.GetKey(KeyCode.Space))
         {
-            Debug.Log(hi);
+            if (chestNums <= woodChest)
+            {
+                Debug.Log("hi");
+            }
         }
     }
 }
